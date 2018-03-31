@@ -9,7 +9,7 @@ This app is a web server that is able to organize and play videos from the app. 
 
 ## Quick start guide
 
-### **IMPORTANT NOTE** You need to install ffmpeg first, and add it to PATH (open console and type ```ffmpeg```, if the app is there), this app is using to get thumbnails and is _**not bundled**_.
+### **IMPORTANT NOTE** You need to install ffmpeg first, and add it to PATH (open console and type ```ffmpeg``` and check if the app is there), this app is using to get thumbnails and is _**not bundled**_.
 
 
 In console type:
