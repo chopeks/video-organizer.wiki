@@ -11,7 +11,7 @@ This app is a web server that is able to organize and play videos from the app. 
 
 ### **IMPORTANT NOTE** You need to install ffmpeg first, and add it to PATH (open console and type ```ffmpeg``` and check if the app is there), this app is using to get thumbnails and is _**not bundled**_.
 
-[App's here](https://github.com/chopeks/video-organizer/releases)
+[Download from here](https://github.com/chopeks/video-organizer/releases)
 
 In console type:
 ```bash
