@@ -10,3 +10,5 @@ To use web app you need to do following steps:
 * type the name you like, and click on a newly generated icon and the app will be in fullscreen now!
 
 ## iOS
+
+I know it's possible as in Android, but didn't bother to check... Try android way?
