@@ -15,7 +15,7 @@ This app is a web server that is able to organize and play videos from the app. 
 
 In console type:
 ```bash
-java -jar movie-viewer.jar
+java -jar video-organizer.jar
 ```
 It should start a browser with GUI soon. If not, open your favorite browser and go to 
 ```
