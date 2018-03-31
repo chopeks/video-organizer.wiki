@@ -30,3 +30,4 @@ Then go to **Settings** in the menu, and add some directory with movies. (The ap
 There is more info about additional topics:
 * [Server, sharing](Server)
 * [Mobile apps](Mobile-apps)
+* [Keyboard shortcuts](Shortcuts)
