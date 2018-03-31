@@ -1,7 +1,7 @@
 Welcome to the video-organizer wiki!
 
-#User Guide
+# User Guide
 
-#Server
+# Server
 
-#Mobile phones
+# Mobile phones
