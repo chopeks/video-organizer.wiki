@@ -4,4 +4,4 @@ Welcome to the video-organizer wiki!
 
 # Server
 
-# Mobile phones
+# Mobile phones(/Mobile apps)
