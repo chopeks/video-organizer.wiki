@@ -20,6 +20,7 @@ java -jar video-organizer.jar
 Or download script
 
 [Windows](../blob/master/run.bat)
+
 [Linux, Mac](../blob/master/run.sh)
 
 It should start a browser with GUI soon. If not, open your favorite browser and go to 
