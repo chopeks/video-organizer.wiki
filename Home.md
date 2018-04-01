@@ -9,7 +9,7 @@ This app is a web server that is able to organize and play videos from the app. 
 
 ## Quick start guide
 
-### **IMPORTANT NOTE** You need to install ffmpeg first, and add it to PATH (open console and type ```ffmpeg``` and check if the app is there), this app is using to get thumbnails and is _**not bundled**_.
+### **IMPORTANT NOTE** You need to install ffmpeg first and put it to same directory as jar or add it to PATH (then open console and type ```ffmpeg``` and check if the app is there), this app is using to get thumbnails and is _**not bundled**_.
 
 [Download from here](https://github.com/chopeks/video-organizer/releases)
 
